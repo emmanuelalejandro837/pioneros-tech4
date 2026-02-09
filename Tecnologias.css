@@ -1,0 +1,214 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f2f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #ffffff, #0063b4);
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header {
+    align-items: stretch;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-titulo img {
+    height: 150px;   /* aquí haces el logo GRANDE */
+    width: auto;
+}
+
+
+header h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+    position: relative;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    height: 50vh; /* ocupa toda la pantalla */
+    background-image: url("img/inteligencia-artificial-cuales-son-las-regulaciones-que-se-impulsan-en-el-mundo-1646974.jpg"); /* tu imagen */
+    background-size: cover; /* que cubra todo */
+    background-position: center;
+    background-repeat: no-repeat;
+    
+  }  
+  .hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #2563eb, #7c3aed);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+  }
+  
+/* HERO */
+.hero {
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 720px;
+    margin: auto;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.hero button {
+    background-color: #00c3ff;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.hero-degradado {
+    background: linear-gradient(45deg, #1e90ff, #8a2be2);
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.hero-degradado:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.hero button:hover {
+    background-color: #007fe6;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 40px;
+}
+
+section h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #1d2671;
+}
+
+section p {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h4 {
+    color: #c33764;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.card-content p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(90deg, #ffffff, #0063b4);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
